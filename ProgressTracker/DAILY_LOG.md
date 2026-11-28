@@ -233,3 +233,17 @@ Copy the following format when recording a new session. Use the date in **YYYY-M
 - **Stopped at / open questions:** Why moving right leftward when sum is too large does not discard a valid pair for the current right endpoint; account for sorted ordering.
 - **Resume checkpoint:** Review the learner's explanation of pointer movement correctness. Then teach same-direction pointers, in-place operations, Java API choices and proceed to learner-written representative practice.
 - **Links / GitHub verification:** No chapter notes or Java practice published for DSA-1.02.
+
+
+---
+
+## 2026-11-29 — DSA-1.02 Remove Duplicates from Sorted Array saved
+- **Type:** Concept lesson, learner-written practice, code review and learner-authorized publication.
+- **Chapter / problem:** DSA-1.02 — Two Pointers; Remove Duplicates from Sorted Array (LeetCode 26).
+- **Session state:** STARTED, not completed.
+- **Covered:** Opposite-end sorted pair elimination; unsorted immutable input with original indices favors one-pass HashMap over sorting plus indexed records; duplicate index overwrite pitfall. Same-direction read/write pointers, sorted duplicate compaction, safe overwrite invariant and valid prefix contract. Discussed conditional self-write elimination, predictable branches, cache/store costs and benchmarking instead of assuming a faster implementation.
+- **Learner evidence:** Correctly reasoned about sorted pointer movement and read >= write. Designed seven targeted cases and independently implemented the compaction logic after concept teaching. Mentor suggested read = 1 rather than 0 to skip the redundant first comparison; retained the learner's preference for unconditional writes on accepted unique values. No material algorithmic hint required during coding.
+- **Practice artifact:** [RemoveDuplicatesFromSortedArray.java](../PracticeCodes/Problems/RemoveDuplicatesFromSortedArray.java) — non-null sorted array (empty permitted), returns unique prefix length, O(n) time, O(1) auxiliary space.
+- **Test artifact:** [RemoveDuplicatesFromSortedArrayTest.java](../PracticeCodes/Problems/RemoveDuplicatesFromSortedArrayTest.java) — mentor-authored dependency-free harness, 7 learner cases + 3 targeted cases + all 6,435 non-decreasing arrays of length 0..8 over seven values including integer extremes. Independent stream-distinct oracle checks exact count and prefix.
+- **Validation:** OpenJDK 21.0.12.1 compiled both sources; PASS: 6445 deterministic tests (count and valid prefix). Fetched published blob SHAs match the locally compiled sources. Solution commit 6c0cc309c3a06c118d9a1aa59414a93f721e956b; test commit 5efc4a69537f5d58eaf131278f74a613528aa3c9.
+- **Stopped at / resume checkpoint:** Remove Duplicates complete as a solved practice problem, not chapter completion. Next teach/assess stable in-place partitioning through Move Zeroes (live practice), then opposite-end palindrome and safe elimination reasoning for representative problems such as Container With Most Water and 3Sum as needed. No additional homework assigned. PROGRESS.md not created; completed chapter note pending learner-approved closure.

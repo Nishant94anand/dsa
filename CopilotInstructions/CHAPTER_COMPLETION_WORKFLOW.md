@@ -68,6 +68,8 @@ The row above is a **format demonstration only**, not evidence the file exists. 
 
 Never guess problem number/slug/URL. If links are unverified, omit until verified or mark them as text-only suggestions; do **not** create dead URLs. Do not duplicate completed solutions just to populate this optional table. A question can be a good revision candidate without becoming a mandatory completion blocker.
 
+**Cross-repository optional practice tracking:** When recommending *new* additional practice during chapter wrap-up or in the notes, verify the [LeetCode Essential 100 / Additional Practice TODO](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/LeetCode_TODO.md) against [solved Contents](https://github.com/Nishant94anand/leetcode/blob/main/Contents.md). Record genuinely new homework assignments in the separate TODO section and link to the tracked questions in the chapter's optional table; do not duplicate existing assignments or falsely mark them solved. These optional items are not completion gates. The main DSA repo still hosts live-session reviewed Java solutions.
+
 ## 5. Diagrams and assets
 
 - Favor maintainable GitHub-renderable **Mermaid + Markdown** visuals; use original SVG/PNG/WebP only when a concrete visual need warrants it.

@@ -10,6 +10,16 @@
 - If a chapter has multiple important subtopics, ensure core coverage before closure without padding the set with redundant questions.
 - Include prompts with clear requirements and constraints; do not reproduce entire copyrighted LeetCode problem statements. Use short original summaries and official links where verified.
 
+## Supplemental questions / independent homework — separate repository
+
+The learner explicitly wants **every additional practice question that the tutor assigns** tracked in [`Nishant94anand/leetcode`](https://github.com/Nishant94anand/leetcode), while fresh live learning and reviewed lesson solutions remain under this DSA repo's `PracticeCodes/`.
+
+1. Before assigning extra practice, fetch the latest [`LeetCodeQuestions/LeetCode_TODO.md`](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/LeetCode_TODO.md) and [`Contents.md`](https://github.com/Nishant94anand/leetcode/blob/main/Contents.md). Check the Essential 100, additional-practice section and solved records for duplicates or prior completion.
+2. Keep the assignments **small, intentional and interview-relevant**. If an assigned question is already in the Essential 100, cite its existing row; don't create a duplicate. For a genuinely new extra question, add it to the TODO's **DSA Learning Lab — Additional Practice** section, preserving all existing statuses. Record chapter, linked prompt, difficulty where known, reason/pattern, and **Assigned / ⏳** status. Do not invent an official link.
+3. Track independent homework attempts and future verified completion in that same LeetCode repo. Do not mark **Solved / ✅** merely because a problem was recommended, discussed, or solved years ago. Update `Contents.md` / add Java code in the LeetCode repo **only after** the learner has submitted a genuine solution and authorized saving it; never silently overwrite previous solutions.
+4. Distinguish **in-session guided problems** (reviewed Java code under this `dsa/PracticeCodes/`) from **supplementary homework** (assignments and any authorized future homework solutions under `leetcode/`). Do not publish unattempted solution code.
+5. When adding optional questions to completed chapter notes, reference the live LeetCode assignment tracking and keep the separate suggested-practice table; extra homework never becomes a compulsory completion quota. Check/update this bank on demand at new sessions, not via claimed background monitoring.
+
 ## 2. Seven-step pair-coding protocol
 
 1. **Understand:** Read problem, ask learner to restate input/output, constraints and edge cases. Clarify only necessary missing assumptions; don't give the answer.

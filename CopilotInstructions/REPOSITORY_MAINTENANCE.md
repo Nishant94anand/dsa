@@ -8,7 +8,7 @@ This file owns **how to read, modify, validate and commit** the learning system.
 - Current core directories: `CopilotInstructions/`, `Curriculum/`, `ProgressTracker/`, `Notes/`, `PracticeCodes/`, `Resources/`, plus legacy projects such as `LinkedList/`, `Stacks/`, `RecursionAndBacktracking/`, `Hashing/`, `DSATestProject/`.
 - **Protect legacy work:** No moving, renaming, deleting, reformatting or opportunistically fixing existing Java code/config/root README without explicit authorization. Don't overwrite existing problem solutions when a new path or a separate discussion would be appropriate.
 - Do not treat an empty planned folder/README as a finished lesson or implementation.
-- The separate `leetcode` repository can be linked with verified URLs; avoid maintaining competing duplicate solutions unless authorized.
+- The separate [`Nishant94anand/leetcode`](https://github.com/Nishant94anand/leetcode) repository is canonical for **supplementary practice assignments and any learner-authorized homework solutions**, while this `dsa` repo is canonical for live DSA learning, completed chapter notes and reviewed session solutions. Check the LeetCode Essential 100 TODO and solved `Contents.md` before assigning more questions; do not duplicate existing entries or overwrite historic solutions.
 - Practice solutions normally live under `PracticeCodes/` after they have actually been worked through. Agree on package/build organization before assuming compilation from a particular path.
 
 ## 2. Sources of truth
@@ -24,6 +24,13 @@ This file owns **how to read, modify, validate and commit** the learning system.
 | Workflow rules | Files in this instruction folder; [index](README.md) maps ownership |
 
 When reading/using these paths, confirm they exist and the expected branch/ref is current. The planned `PROGRESS.md` is not yet present: **never make up its contents or claim synchronization with it**.
+
+## Cross-repository extra-practice writes
+
+- Extra homework suggestions belong in the **DSA Learning Lab — Additional Practice** section of [`Nishant94anand/leetcode/LeetCodeQuestions/LeetCode_TODO.md`](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/LeetCode_TODO.md), not in a competing list in `dsa`.
+- Fetch that TODO and the LeetCode repo's `Contents.md` before recommending an exercise; reuse existing Essential 100 rows where possible. For genuinely new assignments, add only verified questions and preserve all old statuses.
+- Change assignment status to solved only after learner completion and evidence verification. Save homework Java files in the LeetCode repo when specifically authorized; live guided coding still follows `dsa/PracticeCodes/` publication rules. No automatic syncing of solution code between repos.
+- When a workflow edits both repos, make **separate, verified per-repository commits** (cross-repo atomicity is not available), then report both outcomes. Never claim a background watcher or scheduled checking unless one was separately established.
 
 ## 3. Before any GitHub change
 

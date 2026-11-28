@@ -180,3 +180,12 @@ Copy the following format when recording a new session. Use the date in **YYYY-M
 - **Validation:** OpenJDK 21 compiled the exact source files and tests passed 66,441 deterministic checks (11 targeted + 66,430 exhaustively generated pairs). Source Git blob SHA of each compiled file matches the published source blob.
 - **Covered concepts:** Equal-length precondition, mapping char to index via charAt(i)-'a', one-array signed frequency differences, final-zero invariant, fixed alphabet vs Unicode contract, O(n) time and O(1) additional storage.
 - **Next checkpoint:** Start Group Anagrams **fresh** using a canonical character-frequency signature as a HashMap key; teach the needed Java StringBuilder/Map/List APIs and grouping mechanics before learner-led code. Later review Unicode, output-order and allocation trade-offs as syllabus requires. No chapter note or completion status yet.
+
+---
+
+## 2026-11-28 — Additional-practice tracker policy
+- **Type:** Learner-authorized persistent workflow/instructions update, not a chapter completion.
+- **Decision:** Live learning, chapter notes, reviewed in-session Java solutions and checkpoints remain in `Nishant94anand/dsa`. Extra practice questions recommended beyond live lessons are tracked in `Nishant94anand/leetcode`, using the **DSA Learning Lab — Additional Practice** section of `LeetCodeQuestions/LeetCode_TODO.md`. Existing Essential 100 questions are reused rather than duplicated.
+- **Verification and progress:** Before assigning more homework, refresh the LeetCode TODO, its additional-practice section and solved `Contents.md`. Only new recommended extras get new assignment rows; genuine completed homework and code links require learner evidence and authorization. No asynchronous background watching implied.
+- **Updated instructions:** Project Instructions, Learning Workflow, Problem Solving Workflow, Chapter Completion Workflow and Repository Maintenance.
+- **Current chapter state:** `DSA-1.01 — Arrays, Strings and Hashing` remains STARTED. Two Sum and Valid Anagram were saved in the DSA repo; **Group Anagrams is the next in-session fresh problem**. No extra homework newly assigned during this policy update; the LeetCode additional-practice section is initialized with no assignments.

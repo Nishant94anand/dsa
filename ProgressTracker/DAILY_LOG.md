@@ -165,3 +165,18 @@ Copy the following format when recording a new session. Use the date in **YYYY-M
 - **Validation:** Both Java files compiled with OpenJDK 21 and the test harness printed **PASS: 215700 deterministic checks (mathematical sums + input preservation)**. Published blob SHA values matched the compiled local sources. The code was tested before GitHub publication.
 - **Progress assessment:** Two Sum pattern and actual Java implementation covered and saved. Still pending fresh Valid Anagram/frequency counting and Group Anagrams/frequency signatures, along with key Java string/collection API choices and mutation/Unicode/ordering trade-offs before recommending DSA-1.01 completion.
 - **Next checkpoint:** Start fresh Valid Anagram — explain frequency-array vs map intuition and relevant String/array Java APIs; let learner derive and code a fresh solution without referencing old LeetCode implementation. Continue concise contract-based test design.
+
+
+---
+
+## 2026-11-28 — DSA-1.01 Valid Anagram fresh solution saved
+- **Learner authorization:** Explicitly approved saving the fresh Valid Anagram solution and test cases.
+- **Chapter state:** DSA-1.01 STARTED, not completed. PROGRESS.md is not present; no fictional completion rating.
+- **Problem:** Valid Anagram (LeetCode 242), under the specified non-null lowercase English a-z input contract.
+- **Learner solution:** Independently wrote one-pass 26-counter algorithm: early reject on unequal lengths, increment for each character in s and decrement for corresponding character in t, require all counts to end at zero. Correct O(n) time, O(1) auxiliary space; Java Strings unchanged.
+- **Learner test design:** Eight proposed pairs with expected answers: ("a","ab") false, ("","") true, ("","a") false, ("abc","cba") true, ("rat","car") false, ("a","a") true, ("ab","ba") true, ("abc","def") false. Mentor suggested ("aab","abb") false to distinguish exact frequency matching from distinct-character set equality.
+- **Practice artifact:** [ValidAnagram.java](../PracticeCodes/Problems/ValidAnagram.java) — learner-written exact method, with standard standalone class and documentation; reviewed without algorithmic hint required for this problem.
+- **Test artifact:** [ValidAnagramTest.java](../PracticeCodes/Problems/ValidAnagramTest.java) — mentor-authored dependency-free harness implementing the 8 learner tests, 3 further targeted cases, and an independent sorted-array oracle for all pairs of strings of lengths 0..5 over {a,b,c}.
+- **Validation:** OpenJDK 21 compiled the exact source files and tests passed 66,441 deterministic checks (11 targeted + 66,430 exhaustively generated pairs). Source Git blob SHA of each compiled file matches the published source blob.
+- **Covered concepts:** Equal-length precondition, mapping char to index via charAt(i)-'a', one-array signed frequency differences, final-zero invariant, fixed alphabet vs Unicode contract, O(n) time and O(1) additional storage.
+- **Next checkpoint:** Start Group Anagrams **fresh** using a canonical character-frequency signature as a HashMap key; teach the needed Java StringBuilder/Map/List APIs and grouping mechanics before learner-led code. Later review Unicode, output-order and allocation trade-offs as syllabus requires. No chapter note or completion status yet.

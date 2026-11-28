@@ -220,3 +220,16 @@ Copy the following format when recording a new session. Use the date in **YYYY-M
 - **Assessment:** Good conceptual/implementation coverage with concrete original code and tests; no numerical mastery rating or timed-readiness inference. Highest-priority reinforcement: Unicode semantics (code units/points/normalization) and deterministic ordering/allocation trade-offs.
 - **Trackers:** `ProgressTracker/CONTENTS.md` row DSA-1.01 updated with the real chapter note and all three actual Java links. `ProgressTracker/PROGRESS.md` is **absent**: no fictional status/rating file was modified or created without separate authorization.
 - **Next cross-chat checkpoint:** Begin **DSA-1.02 — Two Pointers**, fresh explanations and learner-driven practice, preserving the workflow where actual DSA-session code goes to this repo and extra assigned homework is tracked in `Nishant94anand/leetcode` after checking duplicates.
+
+
+---
+
+## 2026-11-28 — DSA-1.02 Two Pointers (Session 01)
+- **Type:** Concept lesson / interactive dry run.
+- **Chapter / problem:** `DSA-1.02` — Two Pointers; sorted two-sum intuition.
+- **Session state:** STARTED, not completed.
+- **Covered:** Began opposite-end pointers with sorted array [1,3,4,6,8,11,15], target 14; brute force O(n²) versus monotonic O(n)/O(1) opposite-end pointer scan; movement decisions and invariant.
+- **Learner evidence:** First understanding check is pending; no learner code or independently solved new problem yet.
+- **Stopped at / open questions:** Why moving right leftward when sum is too large does not discard a valid pair for the current right endpoint; account for sorted ordering.
+- **Resume checkpoint:** Review the learner's explanation of pointer movement correctness. Then teach same-direction pointers, in-place operations, Java API choices and proceed to learner-written representative practice.
+- **Links / GitHub verification:** No chapter notes or Java practice published for DSA-1.02.

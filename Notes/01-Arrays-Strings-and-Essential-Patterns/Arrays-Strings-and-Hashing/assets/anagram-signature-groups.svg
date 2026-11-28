@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-labelledby="title desc">
+<title id="title">Anagram frequency signatures and grouping</title>
+<desc id="desc">Strings eat, tea and ate map to sparse key a1#e1#t1# and form one list; tan and nat map to a1#n1#t1#; bat has a1#b1#t1#. Alphabetical scanning makes signatures deterministic.</desc>
+<rect width="1080" height="550" fill="#f8fafc"/>
+<rect x="25" y="25" width="1030" height="500" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<text x="58" y="75" font-size="28" font-weight="700" fill="#0f172a">Anagrams: frequency signature → HashMap group</text>
+<text x="58" y="105" font-size="17" fill="#475569">Characters are counted, then emitted in alphabetical order; input order does not change the key.</text>
+<g font-size="18" font-weight="700">
+<text x="90" y="155" fill="#334155">Original words</text><text x="390" y="155" fill="#334155">Canonical sparse key</text><text x="775" y="155" fill="#334155">Grouped result</text>
+</g>
+<g stroke="#94a3b8" stroke-width="1.5" fill="none"><path d="M 286 248 L 350 248"/><path d="M 286 365 L 350 365"/><path d="M 690 248 L 760 248"/><path d="M 690 365 L 760 365"/></g>
+<g fill="#334155"><path d="M350 248l-10 -6v12z"/><path d="M350 365l-10 -6v12z"/><path d="M760 248l-10 -6v12z"/><path d="M760 365l-10 -6v12z"/></g>
+<rect x="65" y="183" width="220" height="130" rx="12" fill="#f0fdf4" stroke="#16a34a"/>
+<rect x="350" y="183" width="340" height="130" rx="12" fill="#dcfce7" stroke="#16a34a"/>
+<rect x="760" y="183" width="250" height="130" rx="12" fill="#f0fdf4" stroke="#16a34a"/>
+<g fill="#14532d"><text x="105" y="218" font-size="22">eat · tea · ate</text><text x="377" y="256" font-size="26" font-weight="700">a1#e1#t1#</text><text x="783" y="238" font-size="21">[eat, tea, ate]</text><text x="783" y="271" font-size="15">frequency: a=1, e=1, t=1</text></g>
+<rect x="65" y="329" width="220" height="115" rx="12" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="350" y="329" width="340" height="115" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<rect x="760" y="329" width="250" height="115" rx="12" fill="#eff6ff" stroke="#2563eb"/>
+<g fill="#1e3a8a"><text x="105" y="376" font-size="22">tan · nat</text><text x="377" y="390" font-size="26" font-weight="700">a1#n1#t1#</text><text x="783" y="375" font-size="21">[tan, nat]</text><text x="783" y="409" font-size="15">frequency: a=1, n=1, t=1</text></g>
+<text x="75" y="484" font-size="17" fill="#475569">Distinct word "bat" receives its own key a1#b1#t1# and its own group.</text>
+<text x="75" y="507" font-size="15" fill="#475569">If a group has zero characters, its key is the empty string (""); duplicates remain duplicated in the list.</text>
+</g>
+</svg>

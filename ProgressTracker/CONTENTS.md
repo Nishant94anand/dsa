@@ -44,7 +44,7 @@
 
 | # | Chapter ID | Chapter / syllabus coverage | Notes | Practice code |
 |---:|---|---|---|---|
-| 4 | `DSA-1.01` | [Arrays, Strings and Hashing](../Curriculum/SYLLABUS.md#arrays-strings-and-hashing-dsa-101) | — | — |
+| 4 | `DSA-1.01` | [Arrays, Strings and Hashing](../Curriculum/SYLLABUS.md#arrays-strings-and-hashing-dsa-101) | [Completed chapter note](../Notes/01-Arrays-Strings-and-Essential-Patterns/Arrays-Strings-and-Hashing/README.md) | [Two Sum](../PracticeCodes/Problems/TwoSum.java); [Valid Anagram](../PracticeCodes/Problems/ValidAnagram.java); [Group Anagrams](../PracticeCodes/Problems/GroupAnagrams.java) |
 | 5 | `DSA-1.02` | [Two Pointers](../Curriculum/SYLLABUS.md#two-pointers-dsa-102) | — | — |
 | 6 | `DSA-1.03` | [Sliding Window](../Curriculum/SYLLABUS.md#sliding-window-dsa-103) | — | — |
 | 7 | `DSA-1.04` | [Prefix Sums and Subarray Problems](../Curriculum/SYLLABUS.md#prefix-sums-and-subarray-problems-dsa-104) | — | — |

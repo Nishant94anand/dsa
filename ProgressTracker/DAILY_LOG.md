@@ -152,3 +152,16 @@ Copy the following format when recording a new session. Use the date in **YYYY-M
 - **Updated teaching plan:** Teach DSA-1.01 topics freshly, including Two Sum, Valid Anagram and Group Anagrams, and offer fresh learner-led Java implementations and fresh contract-based tests without consulting/copying old solutions during attempts. Previous repo solutions are archival context only, not new chapter attempts or proof of current mastery.
 - **Pedagogy:** Retain efficient interview-first teaching (substantive intuition and meaningful hands-on before micro-quizzes); this correction overrides the prior suggestion to skip the earlier solved problems.
 - **New checkpoint:** Begin fresh with array/index traversal and Two Sum; first obtain baseline reasoning, then derive the appropriate representation and allow a new Java implementation. Do not prematurely reveal the full optimized solution.
+
+
+---
+
+## 2026-11-28 — DSA-1.01 Two Sum fresh solution saved
+- **Session:** Continued DSA-1.01 — Arrays, Strings and Hashing. Learner explicitly approved saving the reviewed fresh Two Sum solution in the DSA repository.
+- **Chapter state:** STARTED, not completed. No independent full-chapter rating assigned; PROGRESS.md does not exist.
+- **Fresh practice — Two Sum:** Learner derived brute-force O(n²), considered sort + two pointers O(n log n), then implemented a single-pass HashMap from value to original index. Learner correctly ordered lookup before insertion to handle duplicates and avoid reuse of an index; corrected no-match return to an empty int array. Under the strengthened mathematical-int-sum contract, learner additionally coded arithmetic guards to detect when target - num is not representable as int, without using long. The final reviewed implementation is correct. Mentor supplied the algebraic guard derivation and code-review feedback, so this is **learner-written, hint-assisted**, not unassisted.
+- **Code link:** [TwoSum.java](../PracticeCodes/Problems/TwoSum.java) — single-pass HashMap, expected O(n) time, O(n) space, no input mutation, returns an empty array if no pair exists.
+- **Tests link:** [TwoSumTest.java](../PracticeCodes/Problems/TwoSumTest.java) — mentor-authored, dependency-free testing harness with 12 targeted examples and exhaustive arrays of length 0..5 over 7 values, each against 11 targets and an independent brute-force long-arithmetic oracle; verifies original indices, distinct indices, mathematical sum, return contract and input preservation.
+- **Validation:** Both Java files compiled with OpenJDK 21 and the test harness printed **PASS: 215700 deterministic checks (mathematical sums + input preservation)**. Published blob SHA values matched the compiled local sources. The code was tested before GitHub publication.
+- **Progress assessment:** Two Sum pattern and actual Java implementation covered and saved. Still pending fresh Valid Anagram/frequency counting and Group Anagrams/frequency signatures, along with key Java string/collection API choices and mutation/Unicode/ordering trade-offs before recommending DSA-1.01 completion.
+- **Next checkpoint:** Start fresh Valid Anagram — explain frequency-array vs map intuition and relevant String/array Java APIs; let learner derive and code a fresh solution without referencing old LeetCode implementation. Continue concise contract-based test design.
